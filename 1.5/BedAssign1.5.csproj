@@ -10,13 +10,13 @@
   </PropertyGroup>
   
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <OutputPath>C:\RIMWORLD_Debug\Mods\BedAssignForked\Assemblies</OutputPath>
+    <OutputPath>..\..\Rimworld Debug\Mods\BedAssignForked\Assemblies</OutputPath>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugType>portable</DebugType>
-    <OutputPath>C:\RIMWORLD_Debug\Mods\BedAssignForked\Assemblies</OutputPath>
+    <OutputPath>..\..\..\Rimworld Debug\Mods\BedAssignForked\Assemblies</OutputPath>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
   
